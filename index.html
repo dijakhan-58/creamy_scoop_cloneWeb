@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kreamy Scoops Clone</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.4.2/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tagesschrift&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->c
+    <header class="header">
+      <nav class="nav">
+        <div class="logo">
+          <img src="assets/logo.png" alt="Kreamy Scoops Logo" />
+        </div>
+
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <div class="dashboard" id="dashboard">
+      <div class="close-btn" id="closeBtn">&times;</div>
+      <div class="dashboard-content">
+        <a href="index.html" class="active">Home</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="franshise.html">Franchise</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- section1 -->
+    <section class="hero">
+      <!-- DECORATIVE IMAGES -->
+      <img
+        src="assets/sweenr-banner-2-decor-img-03.png"
+        class="decor decor-top-left"
+        alt=""
+      />
+
+      <div class="decor decor-top-right">
+        <img
+          src="assets/sweeny-home-2-filler-cone-icecream.png"
+          class="cone-ulti"
+          alt=""
+        />
+      </div>
+
+      <img
+        src="assets/sweenr-banner-2-decor-img-01.png"
+        class="decor decor-bottom-right"
+        alt=""
+      />
+
+      <!-- BACK TEXT -->
+      <h1 class="hero-text back">Chill</h1>
+
+      <!-- ICE CREAM -->
+      <div class="cone">
+        <img src="assets/sliderimg.png" alt="Ice Cream Cone" />
+      </div>
+      <!-- svg -->
+      <!-- TOP LEFT SVG ICON -->
+      <img
+        src="https://img.icons8.com/ios/50/ice-cream-bowl.png"
+        class="hero-decor icon-top-left"
+        alt="ice cream bowl"
+      />
+
+      <!-- BOTTOM RIGHT SVG ICON -->
+      <img
+        src="https://img.icons8.com/ios/100/melting-ice-cream.png"
+        class="hero-decor icon-bottom-right"
+        alt="melting ice cream"
+      />
+
+      <div class="hero-slider-nav">
+        <span class="prev">Prev</span>
+        <span class="divider">|</span>
+        <span class="next">Next</span>
+      </div>
+
+      <!-- FRONT TEXT -->
+      <h1 class="hero-text front">
+        <span>Treats</span>
+      </h1>
+
+      <div class="info-box">
+        <div class="feature">
+          <div>
+            <h3>Refreshing Flavours</h3>
+            <p>
+              Discover our refreshing flavours,crafted to invigorate your senses
+              and deliver a delightful burst of taste in every bite.
+            </p>
+          </div>
+        </div>
+
+        <button class="menu-btn">Menu</button>
+
+        <div class="rating">
+          <h3>Happy Customer</h3>
+          <p>⭐ 4.9 (2k+ Reviews)</p>
+        </div>
+      </div>
+    </section>
+    <!-- sec -->
+    <section class="hero1">
+      <!-- DECORATIVE IMAGES -->
+      <img
+        src="assets/sweenr-banner-2-decor-img-01.png"
+        class="decor decor-top-left"
+        alt=""
+      />
+
+      <div class="decor decor-top-right">
+        <img
+          src="assets/sweeny-home-2-filler-cone-icecream.png"
+          class="cone-ulti"
+          alt=""
+        />
+      </div>
+
+      <img
+        src="assets/sweenr-banner-2-decor-img-01.png"
+        class="decor decor-bottom-right"
+        alt=""
+      />
+
+      <!-- BACK TEXT -->
+      <h1 class="hero1-text back">Luxurious</h1>
+
+      <!-- ICE CREAM -->
+      <div class="cone">
+        <img src="assets/Untitled-design-41-1.png" alt="Ice Cream Cone" />
+      </div>
+      <!-- svg -->
+      <!-- TOP LEFT SVG ICON -->
+      <img
+        src="https://img.icons8.com/ios/50/ice-cream-bowl.png"
+        class="hero-decor icon-top-left"
+        alt="ice cream bowl"
+      />
+
+      <!-- BOTTOM RIGHT SVG ICON -->
+      <img
+        src="https://img.icons8.com/ios/100/melting-ice-cream.png"
+        class="hero-decor icon-bottom-right"
+        alt="melting ice cream"
+      />
+
+      <div class="hero-slider-nav">
+        <span class="prev">Prev</span>
+        <span class="divider">|</span>
+        <span class="next">Next</span>
+      </div>
+
+      <!-- FRONT TEXT -->
+      <h1 class="hero-text front">
+        <span>Taste</span>
+      </h1>
+
+      <div class="info-box">
+        <div class="feature">
+          <div>
+            <h3>Nutrition Rich</h3>
+            <p>
+              Discover our refreshing flavours,crafted to invigorate your senses
+              and deliver a delightful burst of taste in every bite.
+            </p>
+          </div>
+        </div>
+
+        <button class="menu-btn">Menu</button>
+
+        <div class="rating">
+          <h3>Happy Customer</h3>
+          <p>⭐ 4.9 (2k+ Reviews)</p>
+        </div>
+      </div>
+    </section>
+    <!-- section2 -->
+    <section class="trending-wrapper">
+      <div class="trending-card">
+        <!-- decorative images -->
+        <img src="assets/decor-img.png" class="decor tl" />
+        <img src="assets/decor-img1.png" class="decor tr" />
+        <img src="assets/decor-img-03.png" class="decor br" />
+
+        <h2 class="trending-title">Trending Now</h2>
+
+        <div class="trending-grid">
+          <div class="item">
+            <img src="assets/ban kabab.jpg" />
+            <h4>Chicken Bun Kabab</h4>
+            <p>$6.99</p>
+          </div>
+
+          <div class="item">
+            <img src="assets/gol_gappe.png" />
+            <h4>Pani Puri</h4>
+            <p>$7.99</p>
+          </div>
+
+          <div class="item">
+            <img src="assets/icecream.png" />
+            <h4>Banana Split</h4>
+            <p>$9.99</p>
+          </div>
+
+          <div class="item">
+            <img src="assets/lahori_faloda.jpeg" />
+            <h4>Lahori Falooda</h4>
+            <p>$7.99</p>
+          </div>
+
+          <div class="item">
+            <img src="assets/Orange-Juice.webp" />
+            <h4>Orange</h4>
+            <p>$4.99 – $6.99</p>
+          </div>
+
+          <div class="item">
+            <img src="assets/peshawari.png" />
+            <h4>Pistachio Peshawari</h4>
+            <p>$4.99 – $7.99</p>
+          </div>
+        </div>
+
+        <button class="view-btn">View All Items</button>
+      </div>
+    </section>
+    <!-- section3 -->
+    <section class="explore-section container-fluid">
+      <img
+        src="assets/sweeny-decor-img-10.png"
+        class="decor-left"
+        alt="Pink Scoop"
+      />
+
+      <h2 class="text-center section-title">Explore Our Scoops!</h2>
+
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-4 text-center">
+            <div class="feature-item mb-5">
+              <div class="icon-box">🍦</div>
+              <h6>Authentic Recipes</h6>
+              <p>
+                Experience the true taste of indulgence with our authentic
+                recipes, crafted to deliver unmatched flavor.
+              </p>
+            </div>
+            <div class="feature-item mb-5">
+              <div class="icon-box">💖</div>
+              <h6>Served With Love</h6>
+              <p>
+                Every scoop is a heartfelt creation, served with love to make
+                your moments extra special.
+              </p>
+            </div>
+            <div class="feature-item">
+              <div class="icon-box">📦</div>
+              <h6>Securely Packed</h6>
+              <p>
+                Our treats are securely packed to ensure freshness and safety,
+                delivering perfection to you.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 text-center">
+            <div class="video-wrapper">
+              <video autoplay muted loop playsinline class="central-video">
+                <source
+                  src="assets/Ice-cream-drip-videowebm.webm"
+                  type="video/webm"
+                />
+              </video>
+              <button class="btn-know-more1">Know More</button>
+            </div>
+          </div>
+
+          <div class="col-lg-4 text-center">
+            <div class="feature-item mb-5">
+              <div class="icon-box">🤝</div>
+              <h6>Committed To Quality</h6>
+              <p>
+                We are committed to quality, using only premium ingredients to
+                create flavors that exceed expectations.
+              </p>
+            </div>
+            <div class="feature-item mb-5">
+              <div class="icon-box">🏷️</div>
+              <h6>Honestly Priced</h6>
+              <p>
+                Enjoy premium quality delights at honestly priced rates,
+                offering exceptional value.
+              </p>
+            </div>
+            <div class="feature-item">
+              <div class="icon-box">🥛</div>
+              <h6>Dairy Goodness</h6>
+              <p>
+                Our natural source of nutrition, free from synthetic hormones
+                and pesticides.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section4 -->
+
+    <section class="special-section">
+      <div class="teal-card">
+        <h3 class="heading">Special Ice Creams</h3>
+
+        <div class="special-content">
+          <!-- LEFT LIST -->
+          <div class="flavor-col">
+            <ul class="flavor-list" id="flavorList">
+              <li class="active" data-img="assets/cookieice.png">
+                Cookies N Cream
+              </li>
+              <li data-img="assets/chiko.webp">Chikoo</li>
+              <li
+                data-img="https://images.unsplash.com/photo-1576506295286-5cda18df43e7?w=400"
+              >
+                Zafran Kulfa
+              </li>
+              <li
+                data-img="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=400"
+              >
+                Vanilla
+              </li>
+            </ul>
+          </div>
+
+          <!-- RIGHT IMAGE -->
+          <div class="image-col">
+            <div class="flavor-image-wrapper">
+              <img
+                id="displayImg"
+                src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400"
+                alt="Ice Cream"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section5 -->
+    <section class="working-section">
+      <div class="working-hours-card">
+        <!-- LEFT : CONE -->
+        <div class="cone-container">
+          <div class="cone-bg-circle"></div>
+          <img
+            src="assets/sweeny-slider-2-img-02.png"
+            class="cone-pink-img"
+            alt="Cone"
+          />
+        </div>
+
+        <!-- CENTER : TEXT -->
+        <div class="hours-info">
+          <h3>Weekly Working Hours</h3>
+          <p class="para-hr">
+            Our weekly working hours are designed to cater to your convenience
+            and needs. Check our schedule and connect with us during our working
+            hours for a seamless experience.
+          </p>
+
+          <ul>
+            <li><b>Monday</b><span>2 pm – 10 pm</span></li>
+            <li><b>Tuesday</b><span>2 pm – 10 pm</span></li>
+            <li class="closed"><b>Wednesday</b><span>Closed</span></li>
+            <li><b>Thursday</b><span>2 pm – 10 pm</span></li>
+            <li><b>Friday</b><span>12 pm – 11 pm</span></li>
+            <li><b>Saturday</b><span>12 pm – 11 pm</span></li>
+            <li><b>Sunday</b><span>12 pm – 10 pm</span></li>
+          </ul>
+        </div>
+
+        <!-- RIGHT : SCOOP -->
+        <div class="choco-container">
+          <img
+            src="assets/wdt-home-1-filler-section-cake-pieces.png"
+            class="falling-flakes"
+            alt="Flakes"
+          />
+          <img
+            src="assets/sweenr-banner-2-decor-img-04 (1).png"
+            class="scoop-chocolate"
+            alt="Scoop"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- insta icon -->
+    <section class="insta-section">
+      <div class="insta-grid">
+        <div class="insta-box">
+          <img src="assets/Cropped_Image-30.png" alt="Post 1" />
+          <div class="insta-hover">
+            <span
+              ><i
+                class="fa-brands fa-instagram"
+                style="font-size: 40px; color: #000"
+              ></i
+            ></span>
+          </div>
+        </div>
+        <div class="insta-box">
+          <img src="assets/Cropped_Image-62.png" alt="Post 2" />
+          <div class="insta-hover">
+            <span
+              ><i
+                class="fa-brands fa-instagram"
+                style="font-size: 40px; color: #000"
+              ></i
+            ></span>
+          </div>
+        </div>
+        <div class="insta-box">
+          <img src="assets/Cropped_Image-87-2048x2048.jpg" alt="Post 3" />
+          <div class="insta-hover">
+            <span
+              ><i
+                class="fa-brands fa-instagram"
+                style="font-size: 40px; color: #000"
+              ></i
+            ></span>
+          </div>
+        </div>
+        <div class="insta-box">
+          <img src="assets/Sugar-Cane-With-Lemon.webp" alt="Post 4" />
+          <div class="insta-hover">
+            <span
+              ><i
+                class="fa-brands fa-instagram"
+                style="font-size: 40px; color: #000"
+              ></i
+            ></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="footer-top">
+        <img src="assets/logo.png" class="footer-logo" alt="Kreamy Scoops" />
+        <p class="footer-text">
+          Welcome to Kreamy Scoops, where tradition meets indulgence in every
+          scoop!
+        </p>
+
+        <div class="social-icons">
+          <a href="#" class="social-icon instagram"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="#" class="social-icon facebook"
+            ><i class="fa-brands fa-facebook-f"></i
+          ></a>
+        </div>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4>GET IN TOUCH</h4>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>17817 FM 529 Suite 150, Houston TX 77095</span>
+            </li>
+            <li><i class="fa-solid fa-phone"></i><span>281 861 5979</span></li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i><span>+1 732-875-9399</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i
+              ><span>ksns1786@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>MENU</h4>
+          <ul>
+            <li>Ice Cream</li>
+            <li>Rolled Ice Cream</li>
+            <li>Peshawari Ice Cream</li>
+            <li>Falooda</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>USEFUL LINKS</h4>
+          <ul>
+            <li>
+              <a href="index.html" style="text-decoration: none; color: inherit"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="aboutus.html"
+                style="text-decoration: none; color: inherit"
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a href="menu.html" style="text-decoration: none; color: inherit"
+                >Menu</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                style="text-decoration: none; color: inherit"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>TIMING</h4>
+          <ul>
+            <li>Mon, Tue & Thu: 2pm – 10pm</li>
+            <li>Wed: Closed</li>
+            <li>Fri–Sat: 12pm – 11pm</li>
+            <li>Sunday: 12pm – 10pm</li>
+          </ul>
+        </div>
+      </div>
+
+      <img
+        src="assets/sweenr-banner-2-decor-img-04 (1).png"
+        class="footer-icecream"
+        alt="ice cream scoop"
+      />
+    </footer>
+
+    <!-- footer -->
+    <footer id="ft">
+      &copy; 2024 Kreamy Scoops. All Rights Reserved. Site By The Walnut Agency
+    </footer>
+
+    <script src="javascript/script.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <script>
+      AOS.init();
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
